@@ -1,0 +1,42 @@
+<?php
+/**
+ * @var \App\View\AppView $this
+ * @var \App\Model\Entity\UserRole $userRole
+ */
+?>
+<div class="card shadow mb-4 col-md-12">
+    <div class="card-header py-3">
+        <h6 class="m-0 font-weight-bold text-primary"><?= __('Add User Role') ?></h6>
+    </div>
+    <div class="card-body">
+        <?= $this->Form->create($userRole) ?>
+        <fieldset>
+            <legend><?= __('Role Information') ?></legend>
+            <div class="row">
+                <div class="col"><?= $this->Form->control('role_name', ['class' => 'form-control bg-light border-0 small']); ?></div>
+            </div>
+            <div class="row">
+                <div class="col"><?= $this->Form->control('created_at', ['class' => 'form-control bg-light border-0 small']); ?></div>
+                <div class="col"><?= $this->Form->control('modified_at', ['class' => 'form-control bg-light border-0 small']); ?></div>
+            </div>
+        </fieldset>
+        <br>
+        <div class="row">
+            <div class="col-sm-12">
+                <button id="submit-info" type="submit" class="btn btn-success btn-icon-split">
+                    <span class="icon text-white-50">
+                        <i class="fas fa-check"></i>
+                    </span>
+                    <span class="text"><?= __('Submit') ?></span>
+                </button>
+                <a id="cancel-info" href="<?= $this->Url->build(['action' => 'index']) ?>" class="btn btn-danger btn-icon-split">
+                    <span class="icon text-white-50">
+                        <i class="fas fa-times"></i>
+                    </span>
+                    <span class="text"><?= __('Cancel') ?></span>
+                </a>
+            </div>
+        </div>
+        <?= $this->Form->end() ?>
+    </div>
+</div>

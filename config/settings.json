@@ -1,0 +1,20 @@
+{
+    "companyName": "Sahnoune phone",
+    "maintenance_mode": false,
+    "default_timezone": "UTC",
+    "contact_email": "support@myapp.com",
+    "name_in_header": "Sahnoune phone",
+    "company_logo": "",
+    "currency": "DA",
+    "print_order_date": false,
+    "print_product_details": false,
+    "auto_passage": false,
+    "auto_passage_date": "2025-01-01",
+    "exercise_database_name": "new db name",
+    "print_totals": false,
+    "include_barcode": "0",
+    "include_qr_code": "0",
+    "include_product_name": "1",
+    "discount_calculation_method": "1",
+    "include_price": "1"
+}

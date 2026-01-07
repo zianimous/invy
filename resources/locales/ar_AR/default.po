@@ -1,0 +1,842 @@
+# LANGUAGE translation of CakePHP Application
+# Copyright YEAR NAME <EMAIL@ADDRESS>
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"POT-Creation-Date: 2023-12-13 22:02+0000\n"
+"PO-Revision-Date: YYYY-mm-DD HH:MM+ZZZZ\n"
+"Last-Translator: NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: ./src/Controller/ContactsController.php:50
+#: ./src/Controller/ContactsController.php:72
+msgid "The contact has been saved."
+msgstr "تم حفظ جهة الاتصال."
+
+#: ./src/Controller/ContactsController.php:54
+#: ./src/Controller/ContactsController.php:76
+msgid "The contact could not be saved. Please, try again."
+msgstr "تعذر حفظ جهة الاتصال. يرجى المحاولة مرة أخرى."
+
+#: ./src/Controller/ContactsController.php:93
+msgid "The contact has been deleted."
+msgstr "تم حذف جهة الاتصال."
+
+#: ./src/Controller/ContactsController.php:95
+msgid "The contact could not be deleted. Please, try again."
+msgstr "تعذر حذف جهة الاتصال. يرجى المحاولة مرة أخرى."
+
+#: ./src/Controller/CustomersController.php:50
+#: ./src/Controller/CustomersController.php:72
+msgid "The customer has been saved."
+msgstr "تم حفظ العميل."
+
+#: ./src/Controller/CustomersController.php:54
+#: ./src/Controller/CustomersController.php:76
+msgid "The customer could not be saved. Please, try again."
+msgstr "تعذر حفظ العميل. يرجى المحاولة مرة أخرى."
+
+#: ./src/Controller/CustomersController.php:93
+msgid "The customer has been deleted."
+msgstr "تم حذف العميل."
+
+#: ./src/Controller/CustomersController.php:95
+msgid "The customer could not be deleted. Please, try again."
+msgstr "تعذر حذف العميل. يرجى المحاولة مرة أخرى."
+
+#: ./src/Controller/OrdersController.php:50
+#: ./src/Controller/OrdersController.php:75
+msgid "The order has been saved."
+msgstr "تم حفظ الطلب."
+
+#: ./src/Controller/OrdersController.php:54
+#: ./src/Controller/OrdersController.php:79
+msgid "The order could not be saved. Please, try again."
+msgstr "تعذر حفظ الطلب. يرجى المحاولة مرة أخرى."
+
+#: ./src/Controller/OrdersController.php:99
+msgid "The order has been deleted."
+msgstr "تم حذف الطلب."
+
+#: ./src/Controller/OrdersController.php:101
+msgid "The order could not be deleted. Please, try again."
+msgstr "تعذر حذف الطلب. يرجى المحاولة مرة أخرى."
+
+#: ./src/Controller/PosController.php:46
+#: ./src/Controller/PosController.php:68
+msgid "The po has been saved."
+msgstr "تم حفظ أمر الشراء."
+
+#: ./src/Controller/PosController.php:50
+#: ./src/Controller/PosController.php:72
+msgid "The po could not be saved. Please, try again."
+msgstr "تعذر حفظ أمر الشراء. يرجى المحاولة مرة أخرى."
+
+#: ./src/Controller/PosController.php:89
+msgid "The po has been deleted."
+msgstr "تم حذف أمر الشراء."
+
+#: ./src/Controller/PosController.php:91
+msgid "The po could not be deleted. Please, try again."
+msgstr "تعذر حذف أمر الشراء. يرجى المحاولة مرة أخرى."
+
+#: ./src/Controller/ProductBrandsController.php:53
+#: ./src/Controller/ProductBrandsController.php:75
+msgid "The product brand has been saved."
+msgstr "تم حفظ علامة المنتج."
+
+#: ./src/Controller/ProductBrandsController.php:57
+#: ./src/Controller/ProductBrandsController.php:79
+#: ./src/Controller/ProductBrandsController.php:126
+msgid "The product brand could not be saved. Please, try again."
+msgstr "تعذر حفظ علامة المنتج. يرجى المحاولة مرة أخرى."
+
+#: ./src/Controller/ProductBrandsController.php:96
+msgid "The product brand has been deleted."
+msgstr "تم حذف علامة المنتج."
+
+#: ./src/Controller/ProductBrandsController.php:98
+msgid "The product brand could not be deleted. Please, try again."
+msgstr "تعذر حذف علامة المنتج. يرجى المحاولة مرة أخرى."
+
+#: ./src/Controller/ProductCategoriesController.php:51
+#: ./src/Controller/ProductCategoriesController.php:73
+msgid "The product category has been saved."
+msgstr "تم حفظ فئة المنتج."
+
+#: ./src/Controller/ProductCategoriesController.php:55
+#: ./src/Controller/ProductCategoriesController.php:77
+msgid "The product category could not be saved. Please, try again."
+msgstr "تعذر حفظ فئة المنتج. يرجى المحاولة مرة أخرى."
+
+#: ./src/Controller/ProductCategoriesController.php:94
+msgid "The product category has been deleted."
+msgstr "تم حذف فئة المنتج."
+
+#: ./src/Controller/ProductCategoriesController.php:96
+msgid "The product category could not be deleted. Please, try again."
+msgstr "تعذر حذف فئة المنتج. يرجى المحاولة مرة أخرى."
+
+#: ./src/Controller/ProductModelsController.php:53
+#: ./src/Controller/ProductModelsController.php:77
+msgid "The product model has been saved."
+msgstr "تم حفظ نموذج المنتج."
+
+#: ./src/Controller/ProductModelsController.php:57
+#: ./src/Controller/ProductModelsController.php:81
+msgid "The product model could not be saved. Please, try again."
+msgstr "تعذر حفظ نموذج المنتج. يرجى المحاولة مرة أخرى."
+
+#: ./src/Controller/ProductModelsController.php:98
+msgid "The product model has been deleted."
+msgstr "تم حذف نموذج المنتج."
+
+#: ./src/Controller/ProductModelsController.php:100
+msgid "The product model could not be deleted. Please, try again."
+msgstr "تعذر حذف نموذج المنتج. يرجى المحاولة مرة أخرى."
+
+#: ./src/Controller/ProductsController.php:58
+#: ./src/Controller/ProductsController.php:84
+msgid "The product has been saved."
+msgstr "تم حفظ المنتج."
+
+msgid "Product"
+msgstr "المنتج"
+
+msgid "Name"
+msgstr "الاسم"
+
+msgid "Quantity"
+msgstr "الكمية"
+
+msgid "Supplier"
+msgstr "المورد"
+
+msgid "Brand"
+msgstr "العلامة التجارية"
+
+msgid "Model"
+msgstr "النموذج"
+
+msgid "Price"
+msgstr "السعر"
+
+msgid "Picture"
+msgstr "الصورة"
+
+msgid "Category"
+msgstr "الفئة"
+
+msgid "Dashboard"
+msgstr "لوحة القيادة"
+
+msgid "Generate Report"
+msgstr "توليد تقرير"
+
+msgid "Total Sales"
+msgstr "إجمالي المبيعات"
+
+msgid "Total Inventory Value"
+msgstr "القيمة الإجمالية للمخزون"
+
+msgid "Total Products in Stock"
+msgstr "إجمالي المنتجات في المخزون"
+
+msgid "Profit Margins"
+msgstr "هوامش الربح"
+
+msgid "Sales"
+msgstr "المبيعات"
+
+msgid "Profit"
+msgstr "الأرباح"
+
+msgid "Earnings Overview"
+msgstr "نظرة عامة على الأرباح"
+
+msgid "Revenue Sources"
+msgstr "مصادر الإيرادات"
+
+msgid "Jan"
+msgstr "يناير"
+
+msgid "Feb"
+msgstr "فبراير"
+
+msgid "Mar"
+msgstr "مارس"
+
+msgid "Apr"
+msgstr "أبريل"
+
+msgid "May"
+msgstr "مايو"
+
+msgid "Jun"
+msgstr "يونيو"
+
+msgid "Jul"
+msgstr "يوليو"
+
+msgid "Aug"
+msgstr "أغسطس"
+
+msgid "Sep"
+msgstr "سبتمبر"
+
+msgid "Oct"
+msgstr "أكتوبر"
+
+msgid "Nov"
+msgstr "نوفمبر"
+
+msgid "Dec"
+msgstr "ديسمبر"
+
+msgid "Order Reference"  
+msgstr "مرجع الطلب"  
+
+msgid "Total"  
+msgstr "المجموع"  
+
+msgid "Date"  
+msgstr "التاريخ" 
+
+msgid "Order"  
+msgstr "الطلب" 
+
+msgid "Recent Orders"  
+msgstr "الطلبات الأخيرة" 
+ 
+msgid "Stock management"  
+msgstr "إدارة المخزون"  
+msgid "Products"  
+msgstr "المنتجات"  
+msgid "Products list"  
+msgstr "قائمة المنتجات"  
+msgid "Add product"  
+msgstr "إضافة منتج"  
+msgid "Add Product"  
+msgstr "إضافة منتج"  
+msgid "Orders"  
+msgstr "الطلبات"  
+msgid "Orders list"  
+msgstr "قائمة الطلبات"  
+msgid "Order list"  
+msgstr "قائمة الطلبات"  
+msgid "Add order"  
+msgstr "إضافة طلب"  
+msgid "Others"  
+msgstr "أخرى"  
+msgid "Brands"  
+msgstr "العلامات التجارية"  
+msgid "Models"  
+msgstr "النماذج"  
+msgid "Categories"  
+msgstr "الفئات"  
+msgid "Engagement management"  
+msgstr "إدارة العلاقات"  
+msgid "Suppliers"  
+msgstr "الموردون"  
+msgid "Suppliers list"  
+msgstr "قائمة الموردين"  
+msgid "Add Supplier"  
+msgstr "إضافة مورد"  
+msgid "Add supplier"  
+msgstr "إضافة مورد"  
+msgid "Edit Customer"  
+msgstr "تعديل عميل"  
+msgid "Edit Supplier"  
+msgstr "تعديل مورد"  
+msgid "Customers"  
+msgstr "العملاء"  
+msgid "Customers list"  
+msgstr "قائمة العملاء"  
+msgid "Add Customer"  
+msgstr "إضافة عميل"  
+msgid "Add customer"  
+msgstr "إضافة عميل"  
+msgid "Contacts"  
+msgstr "جهات الاتصال"  
+msgid "Addons"  
+msgstr "الإضافات"  
+msgid "Toggle Sidebar"  
+msgstr "تبديل الشريط الجانبي"
+
+msgid "Best Selling Items"  
+msgstr "أفضل المنتجات مبيعًا" 
+
+msgid "Sold"  
+msgstr "مبيعة" 
+
+msgid "Categories & Brands"  
+msgstr "الفئات والعلامات التجارية" 
+
+msgid "Quantity"  
+msgstr "الكمية" 
+
+msgid "Categories & Brands"
+msgstr "الفئات والعلامات التجارية"
+
+msgid "Quantity"
+msgstr "الكمية"
+
+msgid "Products"
+msgstr "المنتجات"
+
+msgid "Subtotal"
+msgstr "المجموع الفرعي"
+
+msgid "Action"
+msgstr "الإجراء"
+
+msgid "Complete Sale"
+msgstr "إتمام البيع"
+
+msgid "Print Receipt"
+msgstr "طباعة الإيصال"
+
+msgid "Receipt"
+msgstr "الإيصال"
+
+msgid "Confirm"
+msgstr "تأكيد"
+
+msgid "Succeeded"
+msgstr "تم بنجاح"
+
+msgid "Failed"
+msgstr "فشل"
+
+msgid "No Products Selected"
+msgstr "لم يتم اختيار منتجات"
+
+msgid "You must choose at least one product"
+msgstr "يجب عليك اختيار منتج واحد على الأقل"
+
+msgid "Sale Number"
+msgstr "رقم البيع"
+
+msgid "Processing Sales"
+msgstr "معالجة المبيعات"
+
+msgid "Total Quantity"
+msgstr "الكمية الاجمالية"
+
+msgid "Total Price"
+msgstr "السعر الاجمالي"
+
+msgid "Search by product"
+msgstr "البحث عن منتج"
+
+msgid "Language"
+msgstr "اللغة"
+
+msgid "Point Of Sales"
+msgstr "نقاط البيع"
+
+msgid "Notifications"
+msgstr "الإشعارات"
+
+msgid "Alerts Center"
+msgstr "مركز التنبيهات"
+
+msgid "Show All Alerts"
+msgstr "عرض جميع التنبيهات"
+
+msgid "Messages"
+msgstr "الرسائل"
+
+msgid "Message Center"
+msgstr "مركز الرسائل"
+
+msgid "Read More Messages"
+msgstr "قراءة المزيد من الرسائل"
+
+msgid "Profile"
+msgstr "الملف الشخصي"
+
+msgid "Settings"
+msgstr "الإعدادات"
+
+msgid "Activity Log"
+msgstr "سجل النشاط"
+
+msgid "Logout"
+msgstr "تسجيل الخروج"
+
+msgid "Search for..."
+msgstr "ابحث عن..."
+
+msgid "Edit"
+msgstr "تعديل"
+
+msgid "Add"
+msgstr "اضافة"
+
+msgid "Delete"
+msgstr "حذف"
+
+msgid "Print Ticket"
+msgstr "طباعة الملصق"
+
+msgid "Product list"
+msgstr "قائمة المنتجات"
+
+msgid "RH Management"
+msgstr "إدارة الموارد البشرية"
+
+msgid "Employees"
+msgstr "الموظفون"
+
+msgid "Employees list"
+msgstr "قائمة الموظفين"
+
+msgid "Add Employee"
+msgstr "إضافة موظف"
+
+msgid "Roles & Permissions"
+msgstr "الأدوار والصلاحيات"
+
+msgid "Roles list"
+msgstr "قائمة الأدوار"
+
+msgid "Add Role"
+msgstr "إضافة دور"
+
+msgid "Departments"
+msgstr "الأقسام"
+
+msgid "Departments list"
+msgstr "قائمة الأقسام"
+
+msgid "Add Department"
+msgstr "إضافة قسم"
+
+msgid "Addons"
+msgstr "الإضافات"
+
+msgid "Customer"
+msgstr "العميل"
+
+msgid "Order_date"
+msgstr "تاريخ الطلب"
+
+msgid "Total_quantity"
+msgstr "إجمالي الكمية"
+
+msgid "Total_ht"
+msgstr "الإجمالي (بدون ضريبة)"
+
+msgid "Total_tva"
+msgstr "إجمالي الضريبة"
+
+msgid "Total_ttc"
+msgstr "الإجمالي (مع الضريبة)"
+
+msgid "Total_discount"
+msgstr "إجمالي الخصم"
+
+msgid "Actions"
+msgstr "الإجراءات"
+
+msgid "Sales Journal"
+msgstr "دفتر المبيعات"
+
+msgid "Submit"
+msgstr "إرسال"
+
+msgid "Cancel"
+msgstr "إلغاء"
+
+msgid "Select a customer"
+msgstr "اختر عميلًا"
+
+msgid "Select a supplier"
+msgstr "اختر موردًا"
+
+msgid "Select a product"
+msgstr "اختر منتجًا"
+
+msgid "Add Order"
+msgstr "إضافة طلب"
+
+msgid "Edit Order"
+msgstr "تعديل طلب"
+
+msgid "Total HT"
+msgstr "المجموع بدون الضريبة"
+
+msgid "Total TVA"
+msgstr "إجمالي الضريبة المضافة"
+
+msgid "Total TTC"
+msgstr "المجموع مع الضريبة"
+
+msgid "Brand_name"
+msgstr "اسم العلامة التجارية"
+
+msgid "Logo"
+msgstr "الشعار"
+
+msgid "Created_at"
+msgstr "تاريخ الإنشاء"
+
+msgid "Modified_at"
+msgstr "تاريخ التعديل"
+
+msgid "Brand list"
+msgstr "قائمة العلامات التجارية"
+
+msgid "Brand Name"
+msgstr "اسم العلامة التجارية"
+
+msgid "Edit brand"
+msgstr "تعديل العلامة تجارية"
+
+msgid "Add brand"
+msgstr "إضافة علامة تجارية"
+
+msgid "Model List"
+msgstr "قائمة النماذج"
+
+msgid "Model list"
+msgstr "قائمة النماذج"
+
+msgid "Model_name"
+msgstr "اسم النموذج"
+
+msgid "Model Name"
+msgstr "اسم النموذج"
+
+msgid "Edit Model"
+msgstr "تعديل النموذج"
+
+msgid "Add Model"
+msgstr "إضافة نموذج"
+
+msgid "Edit model"
+msgstr "تعديل النموذج"
+
+msgid "Add model"
+msgstr "إضافة نموذج"
+
+msgid "Category_name"
+msgstr "اسم الفئة"
+
+msgid "Category Name"
+msgstr "اسم الفئة"
+
+msgid "Category list"
+msgstr "قائمة الفئات"
+
+msgid "Edit category"
+msgstr "تعديل الفئة"
+
+msgid "Add category"
+msgstr "إضافة فئة"
+
+msgid "Customer Details"
+msgstr "تفاصيل العميل"
+
+msgid "Supplier Details"
+msgstr "تفاصيل المورد"
+
+msgid "Related Orders"
+msgstr "الطلبات المرتبطة"
+
+msgid "Billing Summary"
+msgstr "ملخص الفواتير"
+
+msgid "Name"
+msgstr "الاسم"
+
+msgid "Phone"
+msgstr "الهاتف"
+
+msgid "Email"
+msgstr "البريد الإلكتروني"
+
+msgid "Id"
+msgstr "الرقم التعريفي"
+
+msgid "Contact Id"
+msgstr "رقم الاتصال"
+
+msgid "Created At"
+msgstr "تم الإنشاء في"
+
+msgid "Modified At"
+msgstr "تم التعديل في"
+
+msgid "Total Purchased"
+msgstr "إجمالي المشتريات"
+
+msgid "Credit Due"
+msgstr "الائتمان المستحق"
+
+msgid "No related orders found."
+msgstr "لم يتم العثور على أي طلبات مرتبطة."
+
+msgid "View"
+msgstr "عرض"
+
+msgid "Edit"
+msgstr "تعديل"
+
+msgid "Delete"
+msgstr "حذف"
+
+msgid "Are you sure you want to delete # {0}?"
+msgstr "هل أنت متأكد أنك تريد حذف # {0}؟"
+
+msgid "Total Discount"
+msgstr "إجمالي الخصم"
+
+msgid "DA"
+msgstr "دج"
+
+msgid "Amount Paid"
+msgstr "المبلغ المدفوع"
+
+msgid "Remaining Balance"
+msgstr "الرصيد المتبقي"
+
+msgid "Cash Back"
+msgstr "المبلغ المسترد"
+
+msgid "Enter amount paid"
+msgstr "أدخل المبلغ المدفوع"
+
+msgid "Remaining balance"
+msgstr "الرصيد المتبقي"
+
+msgid "Remaining"
+msgstr "المتبقى"
+
+msgid "Cash back amount"
+msgstr "مبلغ الاسترداد النقدي"
+
+msgid "Discount"
+msgstr "الخصم"
+
+msgid "Role_name"
+msgstr "الاسم"
+
+msgid "Total Price After Discount"
+msgstr "المجموع بعد الخصم"
+
+msgid "UserRole list"
+msgstr "قائمة الأدوار"
+
+msgid "Customer Orders"
+msgstr "طلبات العملاء"
+
+msgid "Supplier Orders"
+msgstr "طلبات الموردين"
+
+msgid "Taxes"
+msgstr "الضرائب"
+
+msgid "Tax"
+msgstr "ضريبة"
+
+msgid "Add Tax"
+msgstr "إضافة ضريبة"
+
+msgid "Edit Tax"
+msgstr "تعديل الضريبة"
+
+msgid "Rate"
+msgstr "المعدل"
+
+msgid "Tax list"
+msgstr "قائمة الضرائب"
+
+msgid "Contact list"
+msgstr "قائمة جهات الاتصال"
+
+msgid "Contact"
+msgstr "جهة اتصال"
+
+msgid "Supplier list"
+msgstr "قائمة الموردين"
+
+msgid "Customer list"
+msgstr "قائمة العملاء"
+
+msgid "Add Contact"
+msgstr "اضافة جهة الاتصال"
+
+msgid "Edit Contact"
+msgstr "تعديل جهة الاتصال"
+
+msgid "Addons"
+msgstr "الإضافات"
+
+msgid "Copyright"
+msgstr "حقوق النشر"
+
+msgid "Contact Us"
+msgstr "اتصل بنا"
+
+msgid "Email"
+msgstr "البريد الإلكتروني"
+
+msgid "Phone"
+msgstr "الهاتف"
+
+msgid "Category"
+msgstr "الفئة"
+
+msgid "Model"
+msgstr "نموذج"
+
+msgid "Brand"
+msgstr "علامة تجارية"
+
+msgid "Minimum Price"
+msgstr "الحد الأدنى للسعر"
+
+msgid "Maximum Price"
+msgstr "الحد الأقصى للسعر"
+
+msgid "Minimum Quantity"
+msgstr "الحد الأدنى للكمية"
+
+msgid "Maximum Quantity"
+msgstr "الحد الأقصى للكمية"
+
+msgid "Filter"
+msgstr "تصفية"
+
+msgid "Add"
+msgstr "إضافة"
+
+msgid "Sales Journal"
+msgstr "سجل المبيعات"
+
+msgid "Print Ticket"
+msgstr "طباعة التذكرة"
+
+msgid "Delete"
+msgstr "حذف"
+
+msgid "Filter Options"
+msgstr "خيارات الفلترة"
+
+msgid "Close"
+msgstr "إغلاق"
+
+msgid "Apply Filter"
+msgstr "تطبيق الفلتر"
+
+msgid "No filters available."
+msgstr "لا توجد فلاتر متاحة."
+
+msgid "Date from"
+msgstr "التاريخ من"
+
+msgid "Date to"
+msgstr "التاريخ إلى"
+
+msgid "Please add at least one product."
+msgstr "يرجى إضافة منتج واحد على الأقل."
+
+msgid "Last Buy Price"
+msgstr "أحدث سعر شراء"
+
+msgid "Description"
+msgstr "الوصف"
+
+msgid "New Buy Price"
+msgstr "سعر الشراء الجديد"
+
+msgid "New Quantity"
+msgstr "الكمية الجديدة"
+
+msgid "Pending"
+msgstr "معلق"
+
+msgid "Processing"
+msgstr "قيد المعالجة"
+
+msgid "Shipped"
+msgstr "تم الشحن"
+
+msgid "Delivered"
+msgstr "تم التسليم"
+
+msgid "Completed"
+msgstr "مكتمل"
+
+msgid "Cancelled"
+msgstr "ملغى"
+
+msgid "Refunded"
+msgstr "مسترد"
+
+msgid "Returned"
+msgstr "تم الإرجاع"
+
+msgid "Failed"
+msgstr "فشل"
+
+msgid "On Hold"
+msgstr "معلق"
+
+msgid "Awaiting Payment"
+msgstr "في انتظار الدفع"
+
+msgid "Partially Shipped"
+msgstr "تم شحن جزئي"
+
+msgid "Additional Product"
+msgstr "منتج إضافي"
+

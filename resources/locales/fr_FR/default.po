@@ -1,0 +1,871 @@
+# LANGUAGE translation of CakePHP Application
+# Copyright YEAR NAME <EMAIL@ADDRESS>
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"POT-Creation-Date: 2023-12-13 22:02+0000\n"
+"PO-Revision-Date: YYYY-mm-DD HH:MM+ZZZZ\n"
+"Last-Translator: NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: ./src/Controller/ContactsController.php:50
+#: ./src/Controller/ContactsController.php:72
+msgid "The contact has been saved."
+msgstr "Le contact a été enregistré."
+
+#: ./src/Controller/ContactsController.php:54
+#: ./src/Controller/ContactsController.php:76
+msgid "The contact could not be saved. Please, try again."
+msgstr "Le contact n'a pas pu être enregistré. Veuillez réessayer."
+
+#: ./src/Controller/ContactsController.php:93
+msgid "The contact has been deleted."
+msgstr "Le contact a été supprimé."
+
+#: ./src/Controller/ContactsController.php:95
+msgid "The contact could not be deleted. Please, try again."
+msgstr "Le contact n'a pas pu être supprimé. Veuillez réessayer."
+
+#: ./src/Controller/CustomersController.php:50
+#: ./src/Controller/CustomersController.php:72
+msgid "The customer has been saved."
+msgstr "Le client a été enregistré."
+
+#: ./src/Controller/CustomersController.php:54
+#: ./src/Controller/CustomersController.php:76
+msgid "The customer could not be saved. Please, try again."
+msgstr "Le client n'a pas pu être enregistré. Veuillez réessayer."
+
+#: ./src/Controller/CustomersController.php:93
+msgid "The customer has been deleted."
+msgstr "Le client a été supprimé."
+
+#: ./src/Controller/CustomersController.php:95
+msgid "The customer could not be deleted. Please, try again."
+msgstr "Le client n'a pas pu être supprimé. Veuillez réessayer."
+
+#: ./src/Controller/OrdersController.php:50
+#: ./src/Controller/OrdersController.php:75
+msgid "The order has been saved."
+msgstr "La commande a été enregistrée."
+
+#: ./src/Controller/OrdersController.php:54
+#: ./src/Controller/OrdersController.php:79
+msgid "The order could not be saved. Please, try again."
+msgstr "La commande n'a pas pu être enregistrée. Veuillez réessayer."
+
+#: ./src/Controller/OrdersController.php:99
+msgid "The order has been deleted."
+msgstr "La commande a été supprimée."
+
+#: ./src/Controller/OrdersController.php:101
+msgid "The order could not be deleted. Please, try again."
+msgstr "La commande n'a pas pu être supprimée. Veuillez réessayer."
+
+#: ./src/Controller/PosController.php:46
+#: ./src/Controller/PosController.php:68
+msgid "The po has been saved."
+msgstr "La commande d'achat a été enregistrée."
+
+#: ./src/Controller/PosController.php:50
+#: ./src/Controller/PosController.php:72
+msgid "The po could not be saved. Please, try again."
+msgstr "La commande d'achat n'a pas pu être enregistrée. Veuillez réessayer."
+
+#: ./src/Controller/PosController.php:89
+msgid "The po has been deleted."
+msgstr "La commande d'achat a été supprimée."
+
+#: ./src/Controller/PosController.php:91
+msgid "The po could not be deleted. Please, try again."
+msgstr "La commande d'achat n'a pas pu être supprimée. Veuillez réessayer."
+
+#: ./src/Controller/ProductBrandsController.php:53
+#: ./src/Controller/ProductBrandsController.php:75
+msgid "The product brand has been saved."
+msgstr "La marque de produit a été enregistrée."
+
+#: ./src/Controller/ProductBrandsController.php:57
+#: ./src/Controller/ProductBrandsController.php:79
+#: ./src/Controller/ProductBrandsController.php:126
+msgid "The product brand could not be saved. Please, try again."
+msgstr "La marque de produit n'a pas pu être enregistrée. Veuillez réessayer."
+
+#: ./src/Controller/ProductBrandsController.php:96
+msgid "The product brand has been deleted."
+msgstr "La marque de produit a été supprimée."
+
+#: ./src/Controller/ProductBrandsController.php:98
+msgid "The product brand could not be deleted. Please, try again."
+msgstr "La marque de produit n'a pas pu être supprimée. Veuillez réessayer."
+
+#: ./src/Controller/ProductCategoriesController.php:51
+#: ./src/Controller/ProductCategoriesController.php:73
+msgid "The product category has been saved."
+msgstr "La catégorie de produit a été enregistrée."
+
+#: ./src/Controller/ProductCategoriesController.php:55
+#: ./src/Controller/ProductCategoriesController.php:77
+msgid "The product category could not be saved. Please, try again."
+msgstr "La catégorie de produit n'a pas pu être enregistrée. Veuillez réessayer."
+
+#: ./src/Controller/ProductCategoriesController.php:94
+msgid "The product category has been deleted."
+msgstr "La catégorie de produit a été supprimée."
+
+#: ./src/Controller/ProductCategoriesController.php:96
+msgid "The product category could not be deleted. Please, try again."
+msgstr "La catégorie de produit n'a pas pu être supprimée. Veuillez réessayer."
+
+#: ./src/Controller/ProductModelsController.php:53
+#: ./src/Controller/ProductModelsController.php:77
+msgid "The product model has been saved."
+msgstr "Le modèle de produit a été enregistré."
+
+#: ./src/Controller/ProductModelsController.php:57
+#: ./src/Controller/ProductModelsController.php:81
+msgid "The product model could not be saved. Please, try again."
+msgstr "Le modèle de produit n'a pas pu être enregistré. Veuillez réessayer."
+
+#: ./src/Controller/ProductModelsController.php:98
+msgid "The product model has been deleted."
+msgstr "Le modèle de produit a été supprimé."
+
+#: ./src/Controller/ProductModelsController.php:100
+msgid "The product model could not be deleted. Please, try again."
+msgstr "Le modèle de produit n'a pas pu être supprimé. Veuillez réessayer."
+
+#: ./src/Controller/ProductsController.php:58
+#: ./src/Controller/ProductsController.php:84
+msgid "The product has been saved."
+msgstr "Le produit a été enregistré."
+msgid "Product"
+msgstr "Produit"
+
+msgid "Name"
+msgstr "Nom"
+
+msgid "Quantity"
+msgstr "Quantité"
+
+msgid "Supplier"
+msgstr "Fournisseur"
+
+msgid "Brand"
+msgstr "Marque"
+
+msgid "Model"
+msgstr "Modèle"
+
+msgid "Price"
+msgstr "Prix"
+
+msgid "Category"
+msgstr "Categorie"
+
+msgid "Dashboard"
+msgstr "Tableau de bord"
+
+msgid "Generate Report"
+msgstr "Générer un rapport"
+
+msgid "Total Sales"
+msgstr "Total des ventes"
+
+msgid "Total Inventory Value"
+msgstr "Valeur totale du stock"
+
+msgid "Total Products in Stock"
+msgstr "Produits en stock"
+
+msgid "Profit Margins"
+msgstr "Marge bénéficiaire"
+
+msgid "Sales"
+msgstr "Ventes"
+
+msgid "Profit"
+msgstr "Bénéfice"
+
+msgid "Earnings Overview"
+msgstr "Aperçu des gains"
+
+msgid "Revenue Sources"
+msgstr "Sources de revenus"
+
+msgid "Jan"
+msgstr "Jan"
+
+msgid "Feb"
+msgstr "Fév"
+
+msgid "Mar"
+msgstr "Mar"
+
+msgid "Apr"
+msgstr "Avr"
+
+msgid "May"
+msgstr "Mai"
+
+msgid "Jun"
+msgstr "Juin"
+
+msgid "Jul"
+msgstr "Jui"
+
+msgid "Aug"
+msgstr "Aoû"
+
+msgid "Sep"
+msgstr "Sep"
+
+msgid "Oct"
+msgstr "Oct"
+
+msgid "Nov"
+msgstr "Nov"
+
+msgid "Dec"
+msgstr "Déc"
+
+msgid "Order Reference"  
+msgstr "Référence de commande" 
+
+msgid "Total"  
+msgstr "Total"  
+
+msgid "Date"  
+msgstr "Date"  
+
+msgid "Order"  
+msgstr "commande" 
+
+msgid "Recent Orders"  
+msgstr "Commandes récentes" 
+
+msgid "Stock management"  
+msgstr "Gestion des stocks"  
+msgid "Products"  
+msgstr "Produits"  
+msgid "Products list"  
+msgstr "Liste des produits"  
+msgid "Add product"  
+msgstr "Ajouter un produit"  
+msgid "Add Product"  
+msgstr "Ajouter un produit"  
+msgid "Orders"  
+msgstr "Commandes"  
+msgid "Orders list"  
+msgstr "Liste des commandes"  
+msgid "Order list"  
+msgstr "Liste des commandes"  
+msgid "Add order"  
+msgstr "Ajouter une commande"  
+msgid "Others"  
+msgstr "Autres"  
+msgid "Brands"  
+msgstr "Marques"  
+msgid "Models"  
+msgstr "Modèles"  
+msgid "Categories"  
+msgstr "Catégories"  
+msgid "Engagement management"  
+msgstr "Gestion des engagements"  
+msgid "Suppliers"  
+msgstr "Fournisseurs"  
+msgid "Suppliers list"  
+msgstr "Liste des fournisseurs"  
+msgid "Add Supplier"  
+msgstr "Ajouter un fournisseur"  
+msgid "Add supplier"  
+msgstr "Ajouter un fournisseur"  
+msgid "Customers"  
+msgstr "Clients"  
+msgid "Customers list"  
+msgstr "Liste des clients"  
+msgid "Add Customer"  
+msgstr "Ajouter un client"  
+msgid "Add customer"  
+msgstr "Ajouter un client"  
+msgid "Edit Customer"  
+msgstr "Modifier un client"  
+msgid "Edit Supplier"  
+msgstr "Modifier un fournisseur"  
+msgid "Contacts"  
+msgstr "Contacts"  
+msgid "Addons"  
+msgstr "Modules complémentaires"  
+msgid "Toggle Sidebar"  
+msgstr "Basculer la barre latérale" 
+msgid "Best Selling Items"  
+msgstr "Meilleurs Produits Vendu" 
+msgid "Sold"  
+msgstr "Vendu" 
+msgid "Categories & Brands"
+msgstr "Catégories et Marques"
+
+msgid "Processing Sales"
+msgstr "Traitement des ventes"
+
+msgid "Quantity"
+msgstr "Quantité"
+
+msgid "Products"
+msgstr "Produits"
+
+msgid "Subtotal"
+msgstr "Sous-total"
+
+msgid "Action"
+msgstr "Action"
+
+msgid "Complete Sale"
+msgstr "Vente terminée"
+
+msgid "Print Receipt"
+msgstr "Imprimer le reçu"
+
+msgid "Receipt"
+msgstr "Reçu"
+
+msgid "Picture"
+msgstr "photo"
+
+msgid "Confirm"
+msgstr "Confirmer"
+
+msgid "Succeeded"
+msgstr "Réussi"
+
+msgid "Failed"
+msgstr "Échoué"
+
+msgid "No Products Selected"
+msgstr "Aucun produit sélectionné"
+
+msgid "You must choose at least one product"
+msgstr "Vous devez choisir au moins un produit"
+
+msgid "Sale Number"
+msgstr "Numéro de vente"
+
+msgid "Total Quantity"
+msgstr "Quantité totale"
+
+msgid "Total Price"
+msgstr "Prix total"
+
+msgid "Search by product"
+msgstr "Rechercher par produit"
+
+msgid "Language"
+msgstr "Langue"
+
+msgid "Point Of Sales"
+msgstr "Point De Vente"
+
+msgid "Notifications"
+msgstr "Notifications"
+
+msgid "Alerts Center"
+msgstr "Centre D'Alerte"
+
+msgid "Show All Alerts"
+msgstr "Afficher Toutes Les Alertes"
+
+msgid "Messages"
+msgstr "Messages"
+
+msgid "Message Center"
+msgstr "Centre De Messages"
+
+msgid "Read More Messages"
+msgstr "Lire Plus De Messages"
+
+msgid "Profile"
+msgstr "Profil"
+
+msgid "Settings"
+msgstr "Paramètres"
+
+msgid "Activity Log"
+msgstr "Journal D'Activité"
+
+msgid "Logout"
+msgstr "Se Déconnecter"
+
+msgid "Search for..."
+msgstr "Rechercher..."
+
+msgid "Language"
+msgstr "Language"
+
+msgid "Point Of Sales"
+msgstr "Point De Vente"
+
+msgid "Notifications"
+msgstr "Notifications"
+
+msgid "Alerts Center"
+msgstr "Centre D'Alerte"
+
+msgid "Show All Alerts"
+msgstr "Afficher Toutes Les Alertes"
+
+msgid "Messages"
+msgstr "Messages"
+
+msgid "Message Center"
+msgstr "Centre De Messages"
+
+msgid "Read More Messages"
+msgstr "Lire Plus De Messages"
+
+msgid "Profile"
+msgstr "Profil"
+
+msgid "Settings"
+msgstr "Paramètres"
+
+msgid "Activity Log"
+msgstr "Journal D'Activité"
+
+msgid "Logout"
+msgstr "Se Déconnecter"
+
+msgid "Search for..."
+msgstr "Rechercher..."
+
+msgid "Edit"
+msgstr "Modifier"
+
+msgid "Add"
+msgstr "Ajouter"
+
+msgid "Delete"
+msgstr "Supprimer"
+
+msgid "Print Ticket"
+msgstr "Imprimer le ticket"
+
+msgid "Product list"
+msgstr "Liste de produits"
+
+msgid "RH Management"
+msgstr "Gestion des ressources humaines"
+
+msgid "Employees"
+msgstr "Employés"
+
+msgid "Employees list"
+msgstr "Liste des employés"
+
+msgid "Add Employee"
+msgstr "Ajouter un employé"
+
+msgid "Roles & Permissions"
+msgstr "Rôles et permissions"
+
+msgid "Roles list"
+msgstr "Liste des rôles"
+
+msgid "Add Role"
+msgstr "Ajouter un rôle"
+
+msgid "Departments"
+msgstr "Départements"
+
+msgid "Departments list"
+msgstr "Liste des départements"
+
+msgid "Add Department"
+msgstr "Ajouter un département"
+
+msgid "Addons"
+msgstr "Modules complémentaires"
+
+msgid "Customer"
+msgstr "Client"
+
+msgid "Order_date"
+msgstr "Date de commande"
+
+msgid "Total_quantity"
+msgstr "Quantité totale"
+
+msgid "Total_ht"
+msgstr "Total HT"
+
+msgid "Total_tva"
+msgstr "Total TVA"
+
+msgid "Total_ttc"
+msgstr "Total TTC"
+
+msgid "Total_discount"
+msgstr "Remise totale"
+
+msgid "Actions"
+msgstr "Actions"
+
+msgid "Sales Journal"
+msgstr "Journal des Ventes"
+
+msgid "Submit"
+msgstr "Soumettre"
+
+msgid "Cancel"
+msgstr "Annuler"
+
+msgid "Select a customer"
+msgstr "Sélectionner un client"
+
+msgid "Select a supplier"
+msgstr "Sélectionner un fournisseur"
+
+msgid "Select a product"
+msgstr "Sélectionner un produit"
+
+msgid "Add Order"
+msgstr "Ajouter une commande"
+
+msgid "Edit Order"
+msgstr "Modifier une commande"
+
+msgid "Total HT"
+msgstr "Total HT"
+
+msgid "Total TVA"
+msgstr "Total TVA"
+
+msgid "Total TTC"
+msgstr "Total TTC"
+
+msgid "Brand_name"
+msgstr "Nom de la marque"
+
+msgid "Logo"
+msgstr "Logo"
+
+msgid "Created_at"
+msgstr "Créé à"
+
+msgid "Modified_at"
+msgstr "Modifié à"
+
+msgid "Brand list"
+msgstr "Liste des marques"
+
+msgid "Brand Name"
+msgstr "Nom de la marque"
+
+msgid "Add brand"
+msgstr "Ajouter une marque"
+
+msgid "Edit brand"
+msgstr "Modifier La marque"
+
+msgid "Model List"
+msgstr "Liste des modèles"
+
+msgid "Model list"
+msgstr "Liste des modèles"
+
+msgid "Model_name"
+msgstr "Nom du modèle"
+
+msgid "Model Name"
+msgstr "Nom du modèle"
+
+msgid "Edit Model"
+msgstr "Modifier le modèle"
+
+msgid "Add Model"
+msgstr "Ajouter un modèle"
+
+msgid "Edit model"
+msgstr "Modifier le modèle"
+
+msgid "Add model"
+msgstr "Ajouter un modèle"
+
+msgid "Category_name"
+msgstr "Nom de la catégorie"
+
+msgid "Category Name"
+msgstr "Nom de la catégorie"
+
+msgid "Category list"
+msgstr "Liste des catégories"
+
+
+msgid "Edit category"
+msgstr "Modifier la catégorie"
+
+msgid "Add category"
+msgstr "Ajouter une catégorie"
+
+msgid "Customer Details"
+msgstr "Détails du client"
+
+msgid "Supplier Details"
+msgstr "Détails du fournisseur"
+
+msgid "Related Orders"
+msgstr "Commandes associées"
+
+msgid "Billing Summary"
+msgstr "Résumé de facturation"
+
+msgid "Name"
+msgstr "Nom"
+
+msgid "Phone"
+msgstr "Téléphone"
+
+msgid "Email"
+msgstr "Email"
+
+msgid "Id"
+msgstr "Identifiant"
+
+msgid "Contact Id"
+msgstr "Identifiant du contact"
+
+msgid "Created At"
+msgstr "Créé le"
+
+msgid "Modified At"
+msgstr "Modifié le"
+
+msgid "Total Purchased"
+msgstr "Total des achats"
+
+msgid "Credit Due"
+msgstr "Crédit dû"
+
+msgid "No related orders found."
+msgstr "Aucune commande associée trouvée."
+
+msgid "View"
+msgstr "Voir"
+
+msgid "Edit"
+msgstr "Modifier"
+
+msgid "Delete"
+msgstr "Supprimer"
+
+msgid "Are you sure you want to delete # {0}?"
+msgstr "Êtes-vous sûr de vouloir supprimer # {0} ?"
+
+msgid "Total Discount"
+msgstr "Total des réductions"
+
+msgid "DA"
+msgstr "DA"
+
+msgid "Amount Paid"
+msgstr "Montant payé"
+
+msgid "Remaining Balance"
+msgstr "Solde restant"
+
+msgid "Remaining"
+msgstr "Restant"
+
+msgid "Cash Back"
+msgstr "Rendu de monnaie"
+
+msgid "Enter amount paid"
+msgstr "Entrez le montant payé"
+
+msgid "Remaining balance"
+msgstr "Solde restant"
+
+msgid "Cash back amount"
+msgstr "Montant du rendu"
+
+msgid "Discount"
+msgstr "Remise"
+
+msgid "Total Price After Discount"
+msgstr "Total avec Remise"
+
+msgid "Role_name"
+msgstr "Nom"
+
+msgid "UserRole list"
+msgstr "Liste des rôles"
+
+msgid "Customer Orders"
+msgstr "طلبات العملاء"
+
+msgid "Supplier Orders"
+msgstr "طلبات الموردين"
+
+msgid "Taxes"
+msgstr "Taxes"
+
+msgid "Tax"
+msgstr "Taxe"
+
+msgid "Add Tax"
+msgstr "Ajouter une taxe"
+
+msgid "Add Contact"
+msgstr "Ajouter un contact"
+
+msgid "Edit Contact"
+msgstr "Modifier le contact"
+
+msgid "Edit Tax"
+msgstr "Modifier la taxe"
+
+msgid "Rate"
+msgstr "Taux"
+
+msgid "Tax list"
+msgstr "Liste des taxes"
+
+msgid "Contact List"
+msgstr "Liste des contacts"
+
+msgid "Contact"
+msgstr "Contact"
+
+msgid "Supplier List"
+msgstr "Liste des fournisseurs"
+
+msgid "Customer List"
+msgstr "Liste des clients"
+
+msgid "Addons"
+msgstr "Extensions"
+
+msgid "Copyright"
+msgstr "Droits d’auteur"
+
+msgid "Contact Us"
+msgstr "Contactez-nous"
+
+msgid "Email"
+msgstr "E-mail"
+
+msgid "Phone"
+msgstr "Téléphone"
+
+msgid "Category"
+msgstr "Catégorie"
+
+msgid "Model"
+msgstr "Modèle"
+
+msgid "Brand"
+msgstr "Marque"
+
+msgid "Minimum Price"
+msgstr "Prix minimum"
+
+msgid "Maximum Price"
+msgstr "Prix maximum"
+
+msgid "Minimum Quantity"
+msgstr "Quantité minimum"
+
+msgid "Maximum Quantity"
+msgstr "Quantité maximum"
+
+msgid "Filter"
+msgstr "Filtrer"
+
+msgid "Add"
+msgstr "Ajouter"
+
+msgid "Sales Journal"
+msgstr "Journal des ventes"
+
+msgid "Print Ticket"
+msgstr "Imprimer le ticket"
+
+msgid "Delete"
+msgstr "Supprimer"
+
+msgid "Filter Options"
+msgstr "Options de filtrage"
+
+msgid "Close"
+msgstr "Fermer"
+
+msgid "Apply Filter"
+msgstr "Appliquer le filtre"
+
+msgid "No filters available."
+msgstr "Aucun filtre disponible."
+
+msgid "Date from"
+msgstr "Date de début"
+
+msgid "Date to"
+msgstr "Date de fin"
+
+msgid "Please add at least one product."
+msgstr "Veuillez ajouter au moins un produit."
+
+msgid "Last Buy Price"
+msgstr "Dernier prix d'achat"
+
+msgid "Description"
+msgstr "Description"
+
+msgid "New Buy Price"
+msgstr "Nouveau prix d'achat"
+
+msgid "New Quantity"
+msgstr "Nouvelle quantité"
+
+msgid "Pending"
+msgstr "En attente"
+
+msgid "Processing"
+msgstr "En cours de traitement"
+
+msgid "Shipped"
+msgstr "Expédié"
+
+msgid "Delivered"
+msgstr "Livré"
+
+msgid "Completed"
+msgstr "Terminé"
+
+msgid "Cancelled"
+msgstr "Annulé"
+
+msgid "Refunded"
+msgstr "Remboursé"
+
+msgid "Returned"
+msgstr "Retourner"
+
+msgid "Failed"
+msgstr "Échoué"
+
+msgid "On Hold"
+msgstr "En attente"
+
+msgid "Awaiting Payment"
+msgstr "En attente de paiement"
+
+msgid "Partially Shipped"
+msgstr "Partiellement expédié"
+
+msgid "Additional Product"
+msgstr "Produit supplémentaire"

@@ -1,0 +1,6 @@
+# CakePHP specific files #
+##########################
+/dist/*
+/node_modules/*
+/tmp
+/logs
